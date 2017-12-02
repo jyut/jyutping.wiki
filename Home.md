@@ -1,1 +1,3 @@
-Welcome to the jyutping wiki!
+歡迎使用
+
+粵嚟粵掂粵語拼音輸入法
