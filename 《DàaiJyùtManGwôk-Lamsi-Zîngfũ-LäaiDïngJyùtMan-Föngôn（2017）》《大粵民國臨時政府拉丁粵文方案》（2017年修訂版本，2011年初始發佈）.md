@@ -220,3 +220,19 @@ Ngódèi zöeng HêoiZïNaaFâa！
 Ngódèi zöeng cãanceoi sõjáu jìzätfâa DàaiJyùt gê ZïNaa manfâa dùkláu！
 Ngódèi zöeng füifùk GũNaamJyùt sâamcïn nin cin gãujyún gê cyuntũng！
 Ngódèi zöeng hái DàaiJyùt cungsän häauhõeng däksîng gê TungGũ！
+
+----------------------------------
+
+粵獨嘅吶喊 / JyùtDùk ge Nàaphâam / Cantonese Independent Voice
+https://jyutleijyutdim.wordpress.com/
+https://cantonia.wordpress.com/
+https://jyutleijyutdim.blogspot.com/
+
+大粵民國臨時政府 / DàaiJyùtManGwôk LamSi ZîngFũ / Republic of Cantonia Provisional Government
+http://namyuekok.freeforums.org/
+https://www.tapatalk.com/groups/namyuekok/
+
+大粵獨立建國論壇 / DàaiJyùt DùpLàp GînGwôk LèonTaan / The Cantonian People Independence & Establishment of National Forum
+http://cantonia.freeforums.org/
+https://www.tapatalk.com/groups/cantonia/
+
